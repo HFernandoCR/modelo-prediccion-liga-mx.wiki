@@ -22,7 +22,6 @@ o en algunos sistemas:
 python3 --version
 ```
 
-_**[AÑADIR AQUÍ]:** Captura de pantalla mostrando el resultado del comando `python --version`_
 
 **Deberías ver algo como:**
 ```
@@ -36,12 +35,10 @@ o superior (3.9, 3.10, 3.11, 3.12, etc.)
 
 **Paso 2:** Descarga Python desde [python.org](https://www.python.org/downloads/)
 
-_**[AÑADIR AQUÍ]:** Captura de pantalla de la página de descarga de Python_
 
 ** IMPORTANTE para Windows:**
 - Durante la instalación, marca la casilla **"Add Python to PATH"**
 
-_**[AÑADIR AQUÍ]:** Captura del instalador de Python con la opción "Add Python to PATH" marcada_
 
 ---
 
@@ -55,7 +52,6 @@ _**[AÑADIR AQUÍ]:** Captura del instalador de Python con la opción "Add Pytho
 git clone https://github.com/HFernandoCR/modelo-prediccopm-liga-mx.git
 ```
 
-_**[AÑADIR AQUÍ]:** Captura de pantalla del proceso de clonación en la terminal_
 
 **Paso 4:** Entra al directorio del proyecto:
 
@@ -63,7 +59,6 @@ _**[AÑADIR AQUÍ]:** Captura de pantalla del proceso de clonación en la termin
 cd modelo-prediccopm-liga-mx
 ```
 
-_**[AÑADIR AQUÍ]:** Captura mostrando el cambio de directorio_
 
 ---
 
@@ -74,9 +69,6 @@ Si no tienes Git instalado:
 1. Ve al repositorio: https://github.com/HFernandoCR/modelo-prediccopm-liga-mx
 2. Haz clic en el botón verde **"Code"**
 3. Selecciona **"Download ZIP"**
-
-_**[AÑADIR AQUÍ]:** Captura del botón "Download ZIP" en GitHub_
-
 4. Extrae el archivo ZIP en tu carpeta deseada
 5. Abre la terminal en esa carpeta
 
@@ -103,8 +95,6 @@ Un entorno virtual es **FUNDAMENTAL** para:
 ```powershell
 python -m venv venv
 ```
-
-_**[AÑADIR AQUÍ]:** Captura de la creación del entorno virtual en Windows_
 
 #### Linux/Mac (Terminal)
 
@@ -136,8 +126,6 @@ modelo-prediccopm-liga-mx/
 .\venv\Scripts\activate
 ```
 
-_**[AÑADIR AQUÍ]:** Captura de la activación del entorno en PowerShell_
-
 #### Windows (CMD)
 
 ```cmd
@@ -149,9 +137,6 @@ _**[AÑADIR AQUÍ]:** Captura de la activación del entorno en PowerShell_
 ```bash
 source venv/bin/activate
 ```
-
-_**[AÑADIR AQUÍ]:** Captura de la activación del entorno en Linux/Mac_
-
 ---
 
 ###  Verificar que el entorno está activado
@@ -168,7 +153,6 @@ Después de activar, deberías ver `(venv)` al inicio de tu línea de comandos:
 (venv) ~/modelo-prediccopm-liga-mx$
 ```
 
-_**[AÑADIR AQUÍ]:** Captura mostrando el prompt con (venv) al inicio_
 
 ** Si no ves (venv):** El entorno no está activado. Repite el Paso 6.
 
@@ -184,7 +168,6 @@ Con el entorno virtual **ACTIVADO** (debe mostrar `(venv)`):
 pip install -r requirements.txt
 ```
 
-_**[AÑADIR AQUÍ]:** Captura del proceso de instalación de paquetes_
 
 Verás una salida similar a:
 
@@ -209,7 +192,6 @@ Successfully installed pandas-2.1.3 numpy-1.26.2 streamlit-1.28.1 ...
 pip list
 ```
 
-_**[AÑADIR AQUÍ]:** Captura del comando `pip list` mostrando los paquetes instalados_
 
 Deberías ver en la lista:
 - `pandas`
@@ -231,7 +213,6 @@ Deberías ver en la lista:
 python -c "import streamlit, pandas, statsmodels; print(' Instalación exitosa')"
 ```
 
-_**[AÑADIR AQUÍ]:** Captura del mensaje de éxito_
 
 Si ves ` Instalación exitosa`, ¡todo está listo! 
 
@@ -257,7 +238,6 @@ Cuando termines de trabajar con el proyecto:
 deactivate
 ```
 
-_**[AÑADIR AQUÍ]:** Captura mostrando la desactivación (el prompt sin `(venv)`)_
 
 Esto te regresa a tu entorno Python normal. El prefijo `(venv)` desaparecerá.
 
