@@ -14,11 +14,11 @@ Este proyecto implementa un modelo estadístico basado en la **Distribución de 
 
 ### Capturas del Sistema
 
-_**<img width="2547" height="1305" alt="image" src="https://github.com/user-attachments/assets/63e163ed-bd19-4832-bf83-cc0d8250eaf5" />** Captura de pantalla de la interfaz principal de Streamlit_
+**Interfaz principal de Streamlit**  
+<img src="https://github.com/user-attachments/assets/63e163ed-bd19-4832-bf83-cc0d8250eaf5" width="800">
 
-_**<img width="2559" height="1314" alt="image" src="https://github.com/user-attachments/assets/fec0453b-7d3a-4657-8f8b-0883e4a0722e" />** Captura de pantalla de una predicción de ejemplo_
-
----
+**Predicción de ejemplo**  
+<img src="https://github.com/user-attachments/assets/fec0453b-7d3a-4657-8f8b-0883e4a0722e" width="800">
 
 ##  Navegación de la Wiki
 
